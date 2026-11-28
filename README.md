@@ -2,7 +2,9 @@
   <img src="./cards/hero.svg" width="100%" alt="Vignesh animated profile banner"/>
 </div>
 <div align="center">
+  
 <img src="./Profile.jpeg" width="160" alt="Vignesh Profile Photo" />
+
 # VIGNESH
 
 ### AI & Machine Learning Enthusiast | Python Developer
@@ -58,6 +60,7 @@ An academic project exploring automated machine learning workflows and model sel
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vignesh-5120&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=C9D1D9" height="140" alt="Most used languages"/>
 
 </div>
+
 ## CONTRIBUTION ACTIVITY
 
 <p align="center">
