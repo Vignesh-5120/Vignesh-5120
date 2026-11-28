@@ -2,7 +2,7 @@
   <img src="./cards/hero.svg" width="100%" alt="Vignesh animated profile banner"/>
 </div>
 <div align="center">
-
+<img src="./Profile.jpeg" width="160" alt="Vignesh Profile Photo" />
 # VIGNESH
 
 ### AI & Machine Learning Enthusiast | Python Developer
