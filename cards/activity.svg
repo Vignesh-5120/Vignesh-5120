@@ -19,7 +19,7 @@
 
       <text x="40" y="110" fill="white"
         font-size="34" font-weight="bold"
-        font-family="Arial">38</text>
+        font-family="Arial">43</text>
       <text x="40" y="140" fill="#94A3B8"
         font-size="15" font-family="Arial">
         Total contributions
@@ -35,7 +35,7 @@
 
       <text x="650" y="110" fill="#818CF8"
         font-size="34" font-weight="bold"
-        font-family="Arial">7</text>
+        font-family="Arial">8</text>
       <text x="650" y="140" fill="#94A3B8"
         font-size="15" font-family="Arial">
         Active days
