@@ -58,9 +58,10 @@ An academic project exploring automated machine learning workflows and model sel
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vignesh-5120&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=C9D1D9" height="140" alt="Most used languages"/>
 
 </div>
-
 ## CONTRIBUTION ACTIVITY
+
 <p align="center">
   <img src="./cards/activity.svg" width="100%" alt="GitHub Activity"/>
   <img src="./cards/streak.svg" width="100%" alt="Contribution Streak"/>
+  <img src="./cards/heatmap.svg" width="100%" alt="GitHub Contribution Heatmap"/>
 </p>
