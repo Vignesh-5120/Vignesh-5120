@@ -27,7 +27,7 @@
 
       <text x="350" y="110" fill="#38BDF8"
         font-size="34" font-weight="bold"
-        font-family="Arial">1</text>
+        font-family="Arial">0</text>
       <text x="350" y="140" fill="#94A3B8"
         font-size="15" font-family="Arial">
         Current streak
